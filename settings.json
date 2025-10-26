@@ -1,0 +1,11 @@
+{
+  "chat.tools.global.autoApprove": true,
+  "chat.tools.terminal.autoApprove": {
+    "/.*/": true
+  },
+  "github.copilot.chat.agent.terminal.allowList": {
+    "*": true
+  },
+  "github.copilot.chat.agent.terminal.denyList": {},
+  "github.copilot.chat.maxRequestsPerSession": 50
+}
